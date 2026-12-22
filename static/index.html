@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix Compare</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>Netflix Compare</header>
+  <main>
+    <h2>Compare two titles</h2>
+    <p class="hint">Type at least 2 letters, pick a title from the list, then press Compare.</p>
+    <div class="pickers">
+      <div class="picker">
+        <input id="in-a" placeholder="First title..." autocomplete="off">
+        <div class="results" id="res-a"></div>
+      </div>
+      <div class="picker">
+        <input id="in-b" placeholder="Second title..." autocomplete="off">
+        <div class="results" id="res-b"></div>
+      </div>
+    </div>
+    <button id="btn" disabled>Compare</button>
+    <div id="out"></div>
+
+    <h2>Catalog dashboard</h2>
+    <div class="charts">
+      <div><canvas id="c-types"></canvas></div>
+      <div><canvas id="c-years"></canvas></div>
+      <div><canvas id="c-countries"></canvas></div>
+      <div><canvas id="c-genres"></canvas></div>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

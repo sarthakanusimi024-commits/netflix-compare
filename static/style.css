@@ -1,0 +1,21 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #141414; color: #eee; }
+header { padding: 20px; background: #000; color: #e50914; font-size: 24px; font-weight: 700; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+h2 { margin-top: 32px; }
+.hint { color: #999; margin-top: -8px; }
+.pickers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.picker { position: relative; }
+input { width: 100%; padding: 12px; font-size: 16px; border-radius: 6px; border: 1px solid #444;
+        background: #222; color: #eee; box-sizing: border-box; }
+.results { position: absolute; left: 0; right: 0; background: #222; border: 1px solid #444;
+           z-index: 5; max-height: 260px; overflow: auto; }
+.results div { padding: 8px 12px; cursor: pointer; }
+.results div:hover { background: #333; }
+button { margin: 16px 0; padding: 12px 24px; font-size: 16px; background: #e50914; color: #fff;
+         border: 0; border-radius: 6px; cursor: pointer; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+table { width: 100%; border-collapse: collapse; background: #1f1f1f; }
+th, td { padding: 10px; border-bottom: 1px solid #333; text-align: left; vertical-align: top; }
+td.label { color: #aaa; width: 140px; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 700px) { .pickers, .charts { grid-template-columns: 1fr; } }
